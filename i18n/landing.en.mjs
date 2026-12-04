@@ -140,6 +140,8 @@ export default {
   'faq.aApp': "Not in the free test. Customers scan the QR code, sign up with their name and email, and get a bonus for their next visit by email straight away. The full FaveUp app with push notifications is being built. When it launches, you start with a list of customers who want to hear from your place.",
   'faq.qFew': 'What if only a few customers sign up?',
   'faq.aFew': "That's why we start with a free test and a bonus: your staff invite customers to scan, and they get a bonus for their next visit. In three places in Wroclaw, over 200 customers signed up this way. We also count how many come back with the code, so from day one you can see whether it works for you.",
+  'faq.qPosts': "Spending a lot of time on posts but don't know how they turn into sales?",
+  'faq.aPosts': "Most owners don't. Posts and stories take hours every week, and it's hard to count how many customers they actually brought in. With FaveUp you simply see how many customers respond to your messages in the app.",
   'faq.q1': 'How is FaveUp different from SMS marketing, newsletters and social media?',
   'faq.a1': "Social media posts get buried by the algorithm, newsletters get lost among other emails, and every SMS in a campaign is paid for separately. In the full app, a FaveUp push notification lands straight on the phone screen of people who chose to follow your place – no algorithm, no ads, no fighting for reach.",
   'faq.q2': 'Is FaveUp a loyalty program?',
