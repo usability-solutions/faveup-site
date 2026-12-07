@@ -37,6 +37,12 @@
     <link rel="preload" href="../../assets/fonts/dm-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../../css/base.css?v=862ac8fbf6" />
     <link rel="stylesheet" href="../../css/deck.css?v=435500f663" />
+    <style>
+      /* 5 · Owner benefits: six cards in a 3 × 2 grid */
+      .grid-2--six { grid-template-columns: repeat(3, 1fr); }
+      .grid-2--six .card--benefit { min-height: 0; padding: 22px 30px; }
+      .grid-2--six .card--benefit p { margin-top: 30px; font-size: 17px; }
+    </style>
     <script src="/js/consent.js?v=2ecc3de276" data-cookie-button></script>
     <script>
       document.documentElement.classList.add('js');
@@ -282,27 +288,37 @@
 
         <!-- 5 · Owner benefits -->
         <section class="slide slide--light s-benefits" data-slide id="slide-5" aria-roledescription="slajd" aria-label="5 / 12">
-          <h2 class="s-title" data-i18n="d5.title">Benefits for the owner</h2>
-          <div class="grid-2 grid-2--rows">
+          <h2 class="s-title" data-i18n="d5.title">Your benefits as an owner</h2>
+          <div class="grid-2 grid-2--rows grid-2--six">
             <article class="card card--benefit">
               <span class="chip">01</span>
               <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#target" /></svg></span>
-              <p data-i18n="d5.b1">Reaches people who already know and like the place more effectively – they get notified about new products, promotions, events and news</p>
+              <p data-i18n="d5.b1">You reach people who already know and like your place more effectively – they get notified about new products, promotions, events and news</p>
             </article>
             <article class="card card--benefit">
               <span class="chip">02</span>
               <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#chart-column-increasing" /></svg></span>
-              <p data-i18n="d5.b2">Increases sales among loyal customers</p>
+              <p data-i18n="d5.b2">You increase sales among your loyal customers</p>
             </article>
             <article class="card card--benefit">
               <span class="chip">03</span>
               <span class="ico ico--lg ico--alert"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#clock" /></svg></span>
-              <p data-i18n="d5.b3">Can add time-limited offers and boost customer engagement with limited-time promotions</p>
+              <p data-i18n="d5.b3">You can add time-limited offers and boost customer engagement with limited-time promotions</p>
             </article>
             <article class="card card--benefit">
               <span class="chip">04</span>
               <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#send" /></svg></span>
-              <p data-i18n="d5.b4">Gets a simple communication channel without fighting for reach and ads</p>
+              <p data-i18n="d5.b4">You have a simple communication channel without fighting for reach and ads</p>
+            </article>
+            <article class="card card--benefit">
+              <span class="chip">05</span>
+              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#zap" /></svg></span>
+              <p data-i18n="d5.b5">You see the results right away: how many people responded to a message and how many customers came back with the code, instead of guessing what hours spent on posts give you</p>
+            </article>
+            <article class="card card--benefit">
+              <span class="chip">06</span>
+              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#smartphone" /></svg></span>
+              <p data-i18n="d5.b6">You get your own app for your business and use it to build a closer relationship with your regulars</p>
             </article>
           </div>
           <footer class="slide__foot"><span class="slide__brand"><span class="logo logo--foot" aria-hidden="true"><svg><use href="#logo-mark" /></svg></span><span data-i18n="deck.foot">FaveUp · Built with ❤️ for local businesses and their communities</span></span><span>5 / 12</span></footer>
@@ -310,7 +326,7 @@
 
         <!-- 6 · Customer benefits -->
         <section class="slide slide--teal s-benefits" data-slide id="slide-6" aria-roledescription="slajd" aria-label="6 / 12">
-          <h2 class="s-title" data-i18n="d6.title">Benefits for the customer</h2>
+          <h2 class="s-title" data-i18n="d6.title">Benefits for your customers</h2>
           <div class="grid-2 grid-2--rows">
             <article class="card card--benefit">
               <span class="chip">01</span>
@@ -430,7 +446,7 @@
 
         <!-- 10 · Customer app design -->
         <section class="slide slide--light s-design" data-slide id="slide-10" aria-roledescription="slajd" aria-label="10 / 12">
-          <h2 class="s-title" data-i18n="d10.title">Customer app design</h2>
+          <h2 class="s-title" data-i18n="d10.title">App design for your customers</h2>
           <div class="screens">
             <figure><figcaption data-i18n="d10.l1">Push notification</figcaption><img src="../../assets/deck/client-1.webp" alt="" width="560" height="1206" loading="lazy" /></figure>
             <figure><figcaption data-i18n="d10.l2">News</figcaption><img src="../../assets/deck/client-2.webp" alt="" width="560" height="1206" loading="lazy" /></figure>
@@ -442,7 +458,7 @@
 
         <!-- 11 · Owner panel design -->
         <section class="slide slide--light s-design" data-slide id="slide-11" aria-roledescription="slajd" aria-label="11 / 12">
-          <h2 class="s-title" data-i18n="d11.title">Owner panel design</h2>
+          <h2 class="s-title" data-i18n="d11.title">Your panel design</h2>
           <div class="screens">
             <figure><figcaption data-i18n="d11.l1">Dashboard</figcaption><img src="../../assets/deck/owner-1.webp" alt="" width="560" height="1206" loading="lazy" /></figure>
             <figure><figcaption data-i18n="d11.l2">Create a push</figcaption><img src="../../assets/deck/owner-2.webp" alt="" width="560" height="1206" loading="lazy" /></figure>
