@@ -36,6 +36,12 @@
     <link rel="preload" href="../assets/fonts/dm-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../css/base.css?v=862ac8fbf6" />
     <link rel="stylesheet" href="../css/deck.css?v=435500f663" />
+    <style>
+      /* 5 · Owner benefits: six cards in a 3 × 2 grid */
+      .grid-2--six { grid-template-columns: repeat(3, 1fr); }
+      .grid-2--six .card--benefit { min-height: 0; padding: 22px 30px; }
+      .grid-2--six .card--benefit p { margin-top: 30px; font-size: 17px; }
+    </style>
     <script src="/js/consent.js?v=2ecc3de276" data-cookie-button></script>
     <script>
       document.documentElement.classList.add('js');
@@ -242,7 +248,7 @@
               <span class="ico ico--white ico--alert"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#store" /></svg></span>
               <div>
                 <h3 class="callout__label" data-i18n="d4.businessLabel">Dla firmy:</h3>
-                <p data-i18n="d4.business">Po stronie firmy: prosty panel webowy. Piszesz komunikat, AI pomaga go sformułować krótko i angażująco, wysyłasz push jednym przyciskiem - bezpośrednio do ludzi, którzy świadomie cię śledzą. Z gwarancją natychmiastowego dostarczenia, której Instagram nie daje.</p>
+                <p data-i18n="d4.business">Po stronie firmy: prosty panel webowy. Piszesz komunikat, AI pomaga go sformułować krótko i angażująco, wysyłasz push jednym przyciskiem - bezpośrednio do ludzi, którzy świadomie Cię śledzą. Z gwarancją natychmiastowego dostarczenia, której Instagram nie daje.</p>
               </div>
             </article>
           </div>
@@ -281,27 +287,37 @@
 
         <!-- 5 · Owner benefits -->
         <section class="slide slide--light s-benefits" data-slide id="slide-5" aria-roledescription="slajd" aria-label="5 / 12">
-          <h2 class="s-title" data-i18n="d5.title">Korzyści dla właściciela</h2>
-          <div class="grid-2 grid-2--rows">
+          <h2 class="s-title" data-i18n="d5.title">Twoje korzyści jako właściciela</h2>
+          <div class="grid-2 grid-2--rows grid-2--six">
             <article class="card card--benefit">
               <span class="chip">01</span>
               <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#target" /></svg></span>
-              <p data-i18n="d5.b1">Skuteczniej dociera do osób, które już znają i lubią jego miejsce - dostają powiadomienia o nowych produktach, promocjach, wydarzeniach i nowościach</p>
+              <p data-i18n="d5.b1">Skuteczniej docierasz do osób, które już znają i lubią Twoje miejsce - dostają powiadomienia o nowych produktach, promocjach, wydarzeniach i nowościach</p>
             </article>
             <article class="card card--benefit">
               <span class="chip">02</span>
               <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#chart-column-increasing" /></svg></span>
-              <p data-i18n="d5.b2">Zwiększa sprzedaż wśród swoich lojalnych klientów</p>
+              <p data-i18n="d5.b2">Zwiększasz sprzedaż wśród swoich lojalnych klientów</p>
             </article>
             <article class="card card--benefit">
               <span class="chip">03</span>
               <span class="ico ico--lg ico--alert"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#clock" /></svg></span>
-              <p data-i18n="d5.b3">Może dodawać oferty czasowe i zwiększać zaangażowanie klientów poprzez promocje limitowane czasowo</p>
+              <p data-i18n="d5.b3">Możesz dodawać oferty czasowe i zwiększać zaangażowanie klientów poprzez promocje limitowane czasowo</p>
             </article>
             <article class="card card--benefit">
               <span class="chip">04</span>
               <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#send" /></svg></span>
-              <p data-i18n="d5.b4">Zapewnia prosty kanał komunikacji bez walki o zasięgi i reklamy</p>
+              <p data-i18n="d5.b4">Masz prosty kanał komunikacji bez walki o zasięgi i reklamy</p>
+            </article>
+            <article class="card card--benefit">
+              <span class="chip">05</span>
+              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#zap" /></svg></span>
+              <p data-i18n="d5.b5">Od razu widzisz efekty: ile osób zareagowało na wiadomość i ilu klientów wróciło z kodem, zamiast zgadywać, co dają Ci godziny spędzone na postach</p>
+            </article>
+            <article class="card card--benefit">
+              <span class="chip">06</span>
+              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#smartphone" /></svg></span>
+              <p data-i18n="d5.b6">Dostajesz własną apkę dla swojego biznesu i zacieśniasz w niej relację ze stałymi klientami</p>
             </article>
           </div>
           <footer class="slide__foot"><span class="slide__brand"><span class="logo logo--foot" aria-hidden="true"><svg><use href="#logo-mark" /></svg></span><span data-i18n="deck.foot">FaveUp · Tworzone z ❤️ dla lokalnych firm i ich społeczności</span></span><span>5 / 12</span></footer>
@@ -309,7 +325,7 @@
 
         <!-- 6 · Customer benefits -->
         <section class="slide slide--teal s-benefits" data-slide id="slide-6" aria-roledescription="slajd" aria-label="6 / 12">
-          <h2 class="s-title" data-i18n="d6.title">Korzyści dla klienta miejsca</h2>
+          <h2 class="s-title" data-i18n="d6.title">Korzyści dla Twoich klientów</h2>
           <div class="grid-2 grid-2--rows">
             <article class="card card--benefit">
               <span class="chip">01</span>
@@ -429,7 +445,7 @@
 
         <!-- 10 · Customer app design -->
         <section class="slide slide--light s-design" data-slide id="slide-10" aria-roledescription="slajd" aria-label="10 / 12">
-          <h2 class="s-title" data-i18n="d10.title">Design apki dla Klienta</h2>
+          <h2 class="s-title" data-i18n="d10.title">Design apki dla Twoich klientów</h2>
           <div class="screens">
             <figure><figcaption data-i18n="d10.l1">Powiadomienie push</figcaption><img src="../assets/deck/client-1.webp" alt="" width="560" height="1206" loading="lazy" /></figure>
             <figure><figcaption data-i18n="d10.l2">Aktualności</figcaption><img src="../assets/deck/client-2.webp" alt="" width="560" height="1206" loading="lazy" /></figure>
@@ -441,7 +457,7 @@
 
         <!-- 11 · Owner panel design -->
         <section class="slide slide--light s-design" data-slide id="slide-11" aria-roledescription="slajd" aria-label="11 / 12">
-          <h2 class="s-title" data-i18n="d11.title">Design panelu dla Właściciela</h2>
+          <h2 class="s-title" data-i18n="d11.title">Design Twojego panelu</h2>
           <div class="screens">
             <figure><figcaption data-i18n="d11.l1">Pulpit</figcaption><img src="../assets/deck/owner-1.webp" alt="" width="560" height="1206" loading="lazy" /></figure>
             <figure><figcaption data-i18n="d11.l2">Stwórz Push</figcaption><img src="../assets/deck/owner-2.webp" alt="" width="560" height="1206" loading="lazy" /></figure>

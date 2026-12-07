@@ -71,14 +71,17 @@ export default {
   'd4.s2': 'You send short updates to your loyal customers',
   'd4.s3': 'The customer gets up-to-date information (news, events, promotions) without ads or algorithms',
 
-  'd5.title': 'Benefits for the owner',
+  'd5.title': 'Your benefits as an owner',
   'd5.b1':
-    'Reaches people who already know and like the place more effectively – they get notified about new products, promotions, events and news',
-  'd5.b2': 'Increases sales among loyal customers',
-  'd5.b3': 'Can add time-limited offers and boost customer engagement with limited-time promotions',
-  'd5.b4': 'Gets a simple communication channel without fighting for reach and ads',
+    'You reach people who already know and like your place more effectively – they get notified about new products, promotions, events and news',
+  'd5.b2': 'You increase sales among your loyal customers',
+  'd5.b3': 'You can add time-limited offers and boost customer engagement with limited-time promotions',
+  'd5.b4': 'You have a simple communication channel without fighting for reach and ads',
+  'd5.b5':
+    'You see the results right away: how many people responded to a message and how many customers came back with the code, instead of guessing what hours spent on posts give you',
+  'd5.b6': 'You get your own app for your business and use it to build a closer relationship with your regulars',
 
-  'd6.title': 'Benefits for the customer',
+  'd6.title': 'Benefits for your customers',
   'd6.b1': 'Collects favourite venues and places (cafés, clubs, fitness, museums, etc.) and their latest news in one place',
   'd6.b2': 'Eliminates algorithms, ads, irrelevant posts and endless scrolling',
   'd6.b3': 'Can be the first to know about time-limited offers and promotions',
@@ -121,13 +124,13 @@ export default {
   'd9.almost': 'almost',
   'd9.people': 'people signed up<br />to the waitlists',
 
-  'd10.title': 'Customer app design',
+  'd10.title': 'App design for your customers',
   'd10.l1': 'Push notification',
   'd10.l2': 'News',
   'd10.l3': 'Places',
   'd10.l4': 'Settings',
 
-  'd11.title': 'Owner panel design',
+  'd11.title': 'Your panel design',
   'd11.l1': 'Dashboard',
   'd11.l2': 'Create a push',
   'd11.l3': 'QR code',
