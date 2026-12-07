@@ -53,7 +53,7 @@ Any other static host works too, as long as it answers HTTP Range requests for t
 
 | File | Source |
 | --- | --- |
-| `assets/video/faveup-animacja.mp4` | `Fave_Up_Animacja.mp4` re-encoded to 720×1280, H.264 CRF 26, AAC 96k (25 MB → 2.7 MB) |
+| `assets/video/faveup-animacja.mp4` | `Fave_Up_Animacja.mp4` re-encoded to 720×1280, H.264 CRF 26, then the soundtrack halved in volume (`volume=0.5`, AAC 128k) in the file itself, because iOS ignores `video.volume` (25 MB → 2.8 MB) |
 | `assets/FaveUp-Prezentacja.pdf` | the PDF as supplied |
 | `assets/deck/*.webp` | app screens, partner logos and the contact photo cut from the PDF's 4K slide images |
 | `assets/img/` | notification images from the current site, `og.png` is the current share image |
