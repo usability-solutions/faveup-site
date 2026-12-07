@@ -37,10 +37,11 @@
     <link rel="stylesheet" href="../css/base.css?v=862ac8fbf6" />
     <link rel="stylesheet" href="../css/deck.css?v=435500f663" />
     <style>
-      /* 5 · Owner benefits: six cards in a 3 × 2 grid */
-      .grid-2--six { grid-template-columns: repeat(3, 1fr); }
-      .grid-2--six .card--benefit { min-height: 0; padding: 22px 30px; }
-      .grid-2--six .card--benefit p { margin-top: 30px; font-size: 17px; }
+      /* 5 · Owner benefits: six rows, top to bottom (number, text, icon) */
+      .benefit-list { display: grid; grid-auto-rows: 76px; gap: 9px; margin-top: 18px; }
+      .benefit-list .card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; column-gap: 26px; padding: 0 16px 0 26px; }
+      .benefit-list p { font-size: 20px; line-height: 1.35; color: var(--d-ink); text-wrap: pretty; }
+      .benefit-list .ico { width: 54px; height: 54px; }
     </style>
     <script src="/js/consent.js?v=2ecc3de276" data-cookie-button></script>
     <script>
@@ -288,36 +289,36 @@
         <!-- 5 · Owner benefits -->
         <section class="slide slide--light s-benefits" data-slide id="slide-5" aria-roledescription="slajd" aria-label="5 / 12">
           <h2 class="s-title" data-i18n="d5.title">Twoje korzyści jako właściciela</h2>
-          <div class="grid-2 grid-2--rows grid-2--six">
-            <article class="card card--benefit">
+          <div class="benefit-list">
+            <article class="card">
               <span class="chip">01</span>
-              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#target" /></svg></span>
               <p data-i18n="d5.b1">Skuteczniej docierasz do osób, które już znają i lubią Twoje miejsce - dostają powiadomienia o nowych produktach, promocjach, wydarzeniach i nowościach</p>
+              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#target" /></svg></span>
             </article>
-            <article class="card card--benefit">
+            <article class="card">
               <span class="chip">02</span>
-              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#chart-column-increasing" /></svg></span>
               <p data-i18n="d5.b2">Zwiększasz sprzedaż wśród swoich lojalnych klientów</p>
+              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#chart-column-increasing" /></svg></span>
             </article>
-            <article class="card card--benefit">
+            <article class="card">
               <span class="chip">03</span>
-              <span class="ico ico--lg ico--alert"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#clock" /></svg></span>
               <p data-i18n="d5.b3">Możesz dodawać oferty czasowe i zwiększać zaangażowanie klientów poprzez promocje limitowane czasowo</p>
+              <span class="ico ico--lg ico--alert"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#clock" /></svg></span>
             </article>
-            <article class="card card--benefit">
+            <article class="card">
               <span class="chip">04</span>
-              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#send" /></svg></span>
               <p data-i18n="d5.b4">Masz prosty kanał komunikacji bez walki o zasięgi i reklamy</p>
+              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#send" /></svg></span>
             </article>
-            <article class="card card--benefit">
+            <article class="card">
               <span class="chip">05</span>
-              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#zap" /></svg></span>
               <p data-i18n="d5.b5">Od razu widzisz efekty: ile osób zareagowało na wiadomość i ilu klientów wróciło z kodem, zamiast zgadywać, co dają Ci godziny spędzone na postach</p>
+              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#zap" /></svg></span>
             </article>
-            <article class="card card--benefit">
+            <article class="card">
               <span class="chip">06</span>
-              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#smartphone" /></svg></span>
               <p data-i18n="d5.b6">Dostajesz własną apkę dla swojego biznesu i zacieśniasz w niej relację ze stałymi klientami</p>
+              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#smartphone" /></svg></span>
             </article>
           </div>
           <footer class="slide__foot"><span class="slide__brand"><span class="logo logo--foot" aria-hidden="true"><svg><use href="#logo-mark" /></svg></span><span data-i18n="deck.foot">FaveUp · Tworzone z ❤️ dla lokalnych firm i ich społeczności</span></span><span>5 / 12</span></footer>
