@@ -115,6 +115,8 @@ export default {
   'how.cta': 'We start with a free test',
 
   'why.b1Title': 'Talk to people who already like you',
+  'why.bAiTitle': "You don't have to write messages yourself",
+  'why.bAi': 'Know what you want to say? Say it in a few words and AI prepares a message ready to send.',
   'why.b2Title': 'Offers that work right away',
   'why.b4Title': 'A ready-made solution instead of your own app',
   'why.photoAlt': 'Freshly baked cinnamon rolls at a café',
