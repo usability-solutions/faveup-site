@@ -39,10 +39,19 @@
     <link rel="stylesheet" href="../../css/deck.css?v=435500f663" />
     <style>
       /* 5 · Owner benefits: six rows, top to bottom (number, text, icon) */
-      .benefit-list { display: grid; grid-auto-rows: 76px; gap: 9px; margin-top: 18px; }
+      .benefit-list { display: grid; grid-auto-rows: 68px; gap: 8px; margin-top: 14px; }
       .benefit-list .card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; column-gap: 26px; padding: 0 16px 0 26px; }
       .benefit-list p { font-size: 20px; line-height: 1.35; color: var(--d-ink); text-wrap: pretty; }
-      .benefit-list .ico { width: 54px; height: 54px; }
+      .benefit-list .ico { width: 52px; height: 52px; }
+      .benefit-list .card--ai { border: 0; border-left: 6px solid var(--d-teal); padding-left: 20px; background: var(--d-mint); }
+      .benefit-list .card--ai .chip { background: var(--d-teal); color: var(--d-ink-teal); }
+      .benefit-list .card--ai .ico { background: var(--d-teal); color: #fff; }
+      .benefit-list .card--ai p b { font-weight: 700; }
+      /* 3 · Problem: five cards in one row */
+      .grid-4--five { grid-template-columns: repeat(5, 1fr); gap: 14px; }
+      .grid-4--five .card { padding: 16px 16px 18px; }
+      .grid-4--five .card__title { font-size: 17.5px; }
+      .grid-4--five .card__text { font-size: 16px; }
     </style>
     <script src="/js/consent.js?v=2ecc3de276" data-cookie-button></script>
     <script>
@@ -210,7 +219,7 @@
               <p class="s-muted" data-i18n="d3.desc">Local businesses have loyal customers, but no effective, direct channel to reach them. The customer would have come – they just didn't know.</p>
             </div>
           </div>
-          <div class="grid-4">
+          <div class="grid-4 grid-4--five">
             <article class="card">
               <span class="ico"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#megaphone-off" /></svg></span>
               <h3 class="card__title" data-i18n="d3.p1t">No effective channel</h3>
@@ -230,6 +239,11 @@
               <span class="ico ico--alert"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#clock" /></svg></span>
               <h3 class="card__title" data-i18n="d3.p4t">Info arrives too late</h3>
               <p class="card__text s-muted" data-i18n="d3.p4d">Offers and events are gone before the customer finds out</p>
+            </article>
+            <article class="card">
+              <span class="ico ico--alert"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#hammer" /></svg></span>
+              <h3 class="card__title" data-i18n="d3.p5t">Another social is another job</h3>
+              <p class="card__text s-muted" data-i18n="d3.p5d">An owner doesn't need one more profile to run and new posts to come up with every day</p>
             </article>
           </div>
           <footer class="slide__foot"><span class="slide__brand"><span class="logo logo--foot" aria-hidden="true"><svg><use href="#logo-mark" /></svg></span><span data-i18n="deck.foot">FaveUp · Built with ❤️ for local businesses and their communities</span></span><span>3 / 12</span></footer>
@@ -320,6 +334,11 @@
               <span class="chip">06</span>
               <p data-i18n="d5.b6">You get your own app for your business and use it to build a closer relationship with your regulars</p>
               <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#smartphone" /></svg></span>
+            </article>
+            <article class="card card--ai">
+              <span class="chip">AI</span>
+              <p><b data-i18n="d5.aiT">You don't have to write messages yourself.</b> <span data-i18n="d5.aiD">Know what you want to say? Say it in a few words and AI prepares a message ready to send.</span></p>
+              <span class="ico ico--lg"><svg class="i" aria-hidden="true"><use href="../../assets/icons.svg#sparkles" /></svg></span>
             </article>
           </div>
           <footer class="slide__foot"><span class="slide__brand"><span class="logo logo--foot" aria-hidden="true"><svg><use href="#logo-mark" /></svg></span><span data-i18n="deck.foot">FaveUp · Built with ❤️ for local businesses and their communities</span></span><span>5 / 12</span></footer>
